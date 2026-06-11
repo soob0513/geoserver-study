@@ -1,0 +1,21 @@
+# Build output
+target/
+out/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Claude Code
+.claude/
+.mcp.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+/docs/ptz-integration.md
